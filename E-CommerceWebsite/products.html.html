@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products Page</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Products</h1>
+    </header>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+            background-image: url('https://images.unsplash.com/photo-1616400619175-5beda3a17896?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+            background-size: cover;
+            background-position: center;
+            filter: brightness(50%);
+            position: relative;
+            color: white;
+        }
+
+    </style>
+
+    <div class="product-section">
+        <h2>MacBook Pro</h2>
+        <p>Apple MacBook Pro is a macOS laptop, it is powered by a Core i5 processor and it comes with:</p>
+        <ul>
+            <li>Display: 13.30 inch </li>
+            <li>Resolution: 2560x1600 pixels</li>
+            <li>Ram: 12 GB</li>
+            <li>SSD Storage: 512 GB</li>
+        </ul>
+        <div class="price">
+            <strong>Price:</strong> $1,599.00 USD
+            <button onclick="addToCart('MacBook Pro', 1,599.00)">Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="product-section">
+        <h2>Apple MacBook Air M2</h2>
+        <p>Apple MacBook Air M2 is a macOS laptop. It is powered by a Apple M2 processor</p>
+        <ul>
+          <li>Display: 13.60 inch </li>
+          <li>Resolution: 2560 x 1664 pixels</li>
+          <li>Ram: 8 GB</li>
+          <li>SSD Storage: 512 GB</li>
+        </ul>
+        <div class="price">
+            <strong>Price:</strong> $1,199.00 USD
+            <button onclick="addToCart('Product Name 2', 1,199.00)">Add to Cart</button>
+        </div>
+    </div>
+
+    <div class="product-section">
+      <h2>Apple MacBook Pro M3 Max</h2>
+      <p> The 16″ MacBook Pro blasts forward with M3 Pro and M3 Max, radically advanced chips that bring massive performance and capabilities for the most extreme workflows. With best-in-class battery life — up to 22 hours and a beautiful Liquid Retina XDR display, it's a pro laptop without equal.. It comes with a more powerful 14 core CPU, a beefy 30 core GPU, and it starts with 36GB of unified memory and 512GB of SSD storage.</p>
+      <div class="price">
+          <strong>Price:</strong> $3,299.00 USD
+          <button onclick="addToCart('Product Name 2', 3,299.00)">Add to Cart</button>
+      </div>
+  </div>
+
+    <div class="logout-option">
+        <a href="logout.html"><img src="logouticon.png" alt="Logout" width="50" height="50"></a>
+    </div>
+</body>
+</html>
